@@ -20,7 +20,7 @@
       <text x="14" y="20" font-size="12" font-family="'Courier New',monospace" fill="#EDE6D8" opacity=".78">stars earned</text>
     </g>
     <g transform="translate(196,128)">
-      <text x="0" y="0" font-size="30" font-weight="900" fill="#5468FF">165</text>
+      <text x="0" y="0" font-size="30" font-weight="900" fill="#5468FF">166</text>
       <rect x="1" y="10" width="7" height="7" rx="1.5" fill="#5468FF"/>
       <text x="14" y="20" font-size="12" font-family="'Courier New',monospace" fill="#EDE6D8" opacity=".78">public repos</text>
     </g>
